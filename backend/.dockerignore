@@ -1,0 +1,9 @@
+.venv/
+.pytest_cache/
+__pycache__/
+services/__pycache__/
+tests/__pycache__/
+uploads/
+*.pyc
+*.pyo
+*.log

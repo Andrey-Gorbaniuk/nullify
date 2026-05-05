@@ -1,0 +1,5 @@
+{
+  "name": "Nullify",
+  "description": "An AI privacy web app that detects and censors sensitive data in photos.",
+  "requestFramePermissions": []
+}
