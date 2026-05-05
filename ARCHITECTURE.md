@@ -19,7 +19,7 @@ There is no `.git` repository at the project root at the time of the original sc
 
 `docker-compose.yml` defines three services with healthchecks and environment-driven configuration:
 
-- `db`: `postgres:15-alpine`, exposed on `${POSTGRES_PORT:-5432}`.
+- `db`: `postgres:18-alpine`, exposed on `${POSTGRES_PORT:-5432}`.
 - `backend`: builds `./backend`, runs Uvicorn on `${BACKEND_PORT:-8000}`, mounts `./uploads` to `/app/uploads`.
 - `frontend`: builds `./frontend`, serves the Vite build with Nginx, exposed on `${FRONTEND_PORT:-3000}`.
 

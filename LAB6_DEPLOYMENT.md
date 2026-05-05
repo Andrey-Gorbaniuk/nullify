@@ -8,7 +8,7 @@
 
 - `frontend`: React/Vite build, раздается через Nginx.
 - `backend`: FastAPI + Uvicorn, API и обработка изображений.
-- `db`: PostgreSQL 15.
+- `db`: PostgreSQL 18.
 - `reverse proxy`: Nginx внутри frontend-контейнера, проксирует API-запросы в backend.
 - `uploads`: bind mount `./uploads:/app/uploads` для сохранения пользовательских файлов.
 - `postgres_data`: named volume для данных PostgreSQL.
